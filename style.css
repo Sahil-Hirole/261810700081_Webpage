@@ -1,0 +1,189 @@
+body {
+    font-family: sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    background-color: #f4f5f8;
+    margin: 0;
+}
+
+
+#main-header {
+    background-color: #111111;
+    color: white;
+    padding: 20px;
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: right;
+    border-bottom: 1px solid #333333;
+    padding: 15px;
+}
+
+.logo {
+    color: white;
+    font-size: 25px;
+
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+.nav-links a:hover {
+    color: #4d91ff;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 20px;
+}
+
+.hero-content {
+    width: 55%;
+}
+
+.hero-label {
+    color: #4d91ff;
+}
+
+.hero-content h1 {
+    font-size: 2.5rem;
+    color: white;
+    text-transform: uppercase;
+}
+
+.hero-content h2 {
+    color: #b8c9e8;
+}
+
+.hero-description {
+    color: #cccccc;
+}
+
+.hero-location {
+    color: white;
+}
+
+.hero-image {
+    width: 40%;
+}
+
+.hero-image img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.hero-button {
+    display: inline-block;
+    background-color: #4d91ff;
+    color: white;
+    padding: 0.8em 1.5em;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.hero-button:hover {
+    background-color: #2465c5;
+}
+
+
+
+.main-content {
+    width: 80%;
+    margin: auto;
+}
+
+section {
+    padding: 20px;
+}
+
+
+.section-label {
+    color: #3979d5;
+    text-align: center;
+}
+
+h2 {
+    color: rgb(30, 64, 120);
+    text-align: center;
+    text-decoration: underline;
+}
+
+.event-container {
+    display: flex;
+}
+
+.event-card {
+    background-color: white;
+    border: 2px solid #dddddd;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 15px;
+}
+
+.event-card:hover {
+    border-color: #4d91ff;
+}
+
+.event-card img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+h3 {
+    color: hsl(250, 70%, 40%);
+}
+
+.event-number {
+    color: #3979d5;
+}
+
+.contact-list {
+    list-style-type: none;
+    padding: 0;
+}
+
+.contact-list li {
+    border-left: 3px solid #172554;
+    padding: 10px;
+    margin: 10px;
+    background-color: white;
+}
+
+.contact-list i {
+    color: #3979d5;
+    margin-right: 10px;
+}
+
+.button-section {
+    text-align: center;
+}
+
+button {
+    background-color: #172554;
+    color: white;
+    padding: 0.8em 1.5em;
+    border: none;
+    border-radius: 5px;
+    margin: 5px;
+}
+
+
+footer {
+    background-color: #111111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer h2 {
+    color: white;
+    text-decoration: none;
+}
